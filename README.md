@@ -91,25 +91,6 @@ This project focuses on analyzing retail sales data to extract meaningful busine
 
 ## 📸 Visualizations
 
-![
-    
-](<images/MONTHLY SALES TREND.png>)
-
-
-![
-    
-](<images/Sales by Region.png>)
-
-
-![
-    
-](<images/Sles by Category.png>)
-
-![
-    
-](<images/TOP 10 PRODUCTS.png>)
-
-
 ## 📁 Project Structure
 
 ```
